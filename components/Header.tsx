@@ -3,11 +3,29 @@
 import Link from 'next/link';
 import { useState } from 'react';
 
+// Zone di intervento: ogni regione apre a destra il sottomenu con le sue città.
+// Per una nuova città o regione basta aggiungerla qui (il menu mobile resta a parte, più in basso).
+const zoneRegions: { label: string; href: string; cities: { label: string; href: string }[] }[] = [
+  {
+    label: 'SEO in Calabria',
+    href: '/consulenza-seo-in-calabria',
+    cities: [
+      { label: 'SEO a Catanzaro', href: '/consulenza-seo-a-catanzaro' },
+      { label: 'SEO a Cosenza', href: '/consulenza-seo-a-cosenza' },
+      { label: 'SEO a Crotone', href: '/consulenza-seo-a-crotone' },
+      { label: 'SEO a Reggio Calabria', href: '/consulenza-seo-a-reggio-calabria' },
+      { label: 'SEO a Vibo Valentia', href: '/consulenza-seo-a-vibo-valentia' },
+    ],
+  },
+  { label: 'SEO in Basilicata', href: '/consulenza-seo-in-basilicata', cities: [] },
+];
+
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
   const [zonesOpen, setZonesOpen] = useState(false);
   const [seoSubOpen, setSeoSubOpen] = useState(false);
+  const [openRegion, setOpenRegion] = useState<string | null>(null);
 
   return (
     <header className="bg-white shadow-sm sticky top-0 z-50">
@@ -111,29 +129,43 @@ export default function Header() {
                 </svg>
               </button>
               {zonesOpen && (
-                <div className="absolute left-0 mt-0 pt-2 w-72">
+                <div className="absolute left-0 mt-0 pt-2 w-56">
                   <div className="bg-white shadow-lg rounded-lg py-2">
-                    <Link href="/consulenza-seo-in-calabria" className="block px-4 py-2 text-gray-700 hover:bg-purple-50 hover:text-purple-600">
-                      SEO in Calabria
-                    </Link>
-                    <Link href="/consulenza-seo-a-catanzaro" className="block px-4 py-2 pl-8 text-gray-700 hover:bg-purple-50 hover:text-purple-600">
-                      SEO a Catanzaro
-                    </Link>
-                    <Link href="/consulenza-seo-a-cosenza" className="block px-4 py-2 pl-8 text-gray-700 hover:bg-purple-50 hover:text-purple-600">
-                      SEO a Cosenza
-                    </Link>
-                    <Link href="/consulenza-seo-a-crotone" className="block px-4 py-2 pl-8 text-gray-700 hover:bg-purple-50 hover:text-purple-600">
-                      SEO a Crotone
-                    </Link>
-                    <Link href="/consulenza-seo-a-reggio-calabria" className="block px-4 py-2 pl-8 text-gray-700 hover:bg-purple-50 hover:text-purple-600">
-                      SEO a Reggio Calabria
-                    </Link>
-                    <Link href="/consulenza-seo-a-vibo-valentia" className="block px-4 py-2 pl-8 text-gray-700 hover:bg-purple-50 hover:text-purple-600">
-                      SEO a Vibo Valentia
-                    </Link>
-                    <Link href="/consulenza-seo-in-basilicata" className="block px-4 py-2 text-gray-700 hover:bg-purple-50 hover:text-purple-600">
-                      SEO in Basilicata
-                    </Link>
+                    {zoneRegions.map((region) => (
+                      <div
+                        key={region.href}
+                        className="relative"
+                        onMouseEnter={() => setOpenRegion(region.href)}
+                        onMouseLeave={() => setOpenRegion(null)}
+                      >
+                        {/* Il sottomenu si apre a sinistra: "Zone di intervento" è vicino al bordo destro */}
+                        <Link
+                          href={region.href}
+                          className="flex items-center px-4 py-2 text-gray-700 hover:bg-purple-50 hover:text-purple-600"
+                        >
+                          {region.cities.length > 0 ? (
+                            <svg className="w-3 h-3 mr-2 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
+                            </svg>
+                          ) : (
+                            <span className="w-3 mr-2" />
+                          )}
+                          {region.label}
+                        </Link>
+
+                        {region.cities.length > 0 && openRegion === region.href && (
+                          <div className="absolute right-full top-0 pr-1 w-60">
+                            <div className="bg-white shadow-lg rounded-lg py-2">
+                              {region.cities.map((city) => (
+                                <Link key={city.href} href={city.href} className="block px-4 py-2 text-sm text-gray-600 hover:bg-purple-50 hover:text-purple-600">
+                                  {city.label}
+                                </Link>
+                              ))}
+                            </div>
+                          </div>
+                        )}
+                      </div>
+                    ))}
                   </div>
                 </div>
               )}
