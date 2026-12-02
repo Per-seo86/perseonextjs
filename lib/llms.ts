@@ -25,6 +25,7 @@ const pages: { title: string; path: string; description: string }[] = [
   { title: 'Consulenza SEO a Reggio Calabria', path: '/consulenza-seo-a-reggio-calabria/', description: 'Consulenza SEO per turismo sullo Stretto e in Aspromonte, bergamotto, agroalimentare e attività locali di Reggio Calabria.' },
   { title: 'Consulenza SEO a Vibo Valentia', path: '/consulenza-seo-a-vibo-valentia/', description: 'Consulenza SEO per turismo sulla Costa degli Dei, prodotti tipici e attività locali di Vibo Valentia.' },
   { title: 'Consulenza SEO in Calabria', path: '/consulenza-seo-in-calabria/', description: 'Consulenza SEO per aziende calabresi.' },
+  { title: 'Consulenza SEO in Basilicata', path: '/consulenza-seo-in-basilicata/', description: 'Consulenza SEO per turismo, agroalimentare, aziende B2B e professionisti di Potenza e Matera.' },
   { title: 'Google Ads Specialist', path: '/google-ads-specialist/', description: 'Gestione e ottimizzazione di campagne Google Ads.' },
   { title: 'Meta Ads Specialist', path: '/meta-ads-specialist/', description: 'Gestione di campagne pubblicitarie su Facebook e Instagram.' },
   { title: 'Risultati', path: '/risultati/', description: 'Case study e risultati ottenuti con SEO, Google Ads e Meta Ads.' },

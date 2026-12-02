@@ -131,6 +131,9 @@ export default function Header() {
                     <Link href="/consulenza-seo-a-vibo-valentia" className="block px-4 py-2 pl-8 text-gray-700 hover:bg-purple-50 hover:text-purple-600">
                       SEO a Vibo Valentia
                     </Link>
+                    <Link href="/consulenza-seo-in-basilicata" className="block px-4 py-2 text-gray-700 hover:bg-purple-50 hover:text-purple-600">
+                      SEO in Basilicata
+                    </Link>
                   </div>
                 </div>
               )}
@@ -194,6 +197,9 @@ export default function Header() {
             </Link>
             <Link href="/consulenza-seo-a-vibo-valentia" className="block py-2 pl-12 text-sm text-gray-600">
               SEO a Vibo Valentia
+            </Link>
+            <Link href="/consulenza-seo-in-basilicata" className="block py-2 pl-8 text-sm text-gray-600">
+              SEO in Basilicata
             </Link>
             <Link href="/blog" className="block py-2 text-gray-700">
               Blog
