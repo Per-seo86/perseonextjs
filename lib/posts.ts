@@ -5152,6 +5152,163 @@ Redirect 301 /categoria/nome-slug-2 https://www.tuosito.it/categoria/nome-slug`
       }
     ]
   },
+  {
+    "slug": "creativita-advantage-plus-ia-rischi",
+    "title": "Creatività Advantage+ con l'IA: perché rischi di storpiare il brand del tuo cliente",
+    "category": "meta-ads",
+    "subcategory": "creativita-meta-ads",
+    "image": "/images/creativita-ia-brand-storpiato-featured.webp",
+    "imageAiGenerated": true,
+    "date": "2026-12-02",
+    "excerpt": "Hai mai attivato la generazione di immagini di Meta e pensato \"wow\"? Poi hai guardato l'etichetta del prodotto. Vediamo perché conviene rimettere mano alla fotocamera.",
+    "content": "",
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Lo confesso: la prima volta che ho attivato la generazione di immagini nelle creatività Advantage+ di Meta sono rimasto a bocca aperta. Avevo caricato una grafica fatta su Canva, onesta e un po' piatta, e Ads Manager me l'ha restituita trasformata: luci da studio fotografico, sfondo ambientato, profondità. Roba che sembrava uscita da un'agenzia milanese."
+      },
+      {
+        "type": "paragraph",
+        "content": "Poi ho ingrandito l'anteprima. E ho guardato l'etichetta."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "content": "Cosa succede quando lasci le creatività in mano all'IA di Meta?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Mi è capitato con una latta, il prodotto di un cliente. L'immagine di partenza era pulita: la latta in primo piano, l'etichetta perfettamente leggibile, il logo al suo posto. Nelle varianti generate dall'IA la latta c'era ancora, ambientata benissimo. L'etichetta invece era completamente deformata: lettere inventate, parole scomposte, una grafica che con l'originale non aveva più niente a che fare. Non era un dettaglio da sistemare con un ritocco. Era un'altra etichetta."
+      },
+      {
+        "type": "paragraph",
+        "content": "Ho dovuto abbandonare l'idea. Tutte quelle varianti spettacolari sono rimaste lì, inutilizzabili."
+      },
+      {
+        "type": "paragraph",
+        "content": "In buona sostanza: un'inserzione bellissima per un marchio che non esiste."
+      },
+      {
+        "type": "paragraph",
+        "content": "Non è un difetto di quel giorno o di quell'account. I modelli che generano immagini (Meta AI, ma anche Gemini e gli altri) non \"leggono\" il testo come facciamo noi: lo trattano come una forma da ridisegnare. E quando ridisegnano una forma che non capiscono, la reinventano. Su uno sfondo va benissimo. Su un logo, no."
+      },
+      {
+        "type": "paragraph",
+        "content": "Il problema vero è che queste ottimizzazioni lavorano in automatico. Tu carichi un'immagine, Meta ne produce le varianti e le mostra al pubblico che ritiene più adatto. Se non controlli l'anteprima di ogni posizionamento, quell'etichetta storpiata può girare per giorni nel feed di migliaia di persone. Con il budget del tuo cliente."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "content": "Dove si attivano (e si disattivano) queste ottimizzazioni?"
+      },
+      {
+        "type": "paragraph",
+        "content": "A livello di inserzione, nella sezione dedicata alle creatività Advantage+, trovi l'elenco delle ottimizzazioni automatiche. Le due che ci interessano le riconosci dal bollino \"Meta AI\":"
+      },
+      {
+        "type": "image",
+        "src": "/images/advantage-generazione-immagini.webp",
+        "alt": "Opzione \"Generazione di immagini per le creatività Advantage+\" in Ads Manager, con il bollino Meta AI"
+      },
+      {
+        "type": "image",
+        "src": "/images/advantage-generazione-video.webp",
+        "alt": "Opzione \"Generazione di video per le creatività Advantage+\" in Ads Manager, con il bollino Meta AI"
+      },
+      {
+        "type": "paragraph",
+        "content": "La descrizione è la stessa per entrambe: \"Aggiungi i contenuti multimediali generati per diversificare le tue creatività\". Tradotto:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Generazione di immagini per le creatività Advantage+: crea nuove versioni della tua immagine, cambiando sfondo, ambientazione e luci.",
+          "Generazione di video per le creatività Advantage+: anima un'immagine statica o rimonta i tuoi video, aggiungendo movimento ed effetti."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": "Attenzione: per molto tempo Meta ha tenuto diverse ottimizzazioni attive di default, e chi non se ne accorgeva le ritrovava accese senza averle mai scelte. Da quest'anno Meta dichiara che le tue preferenze di disattivazione restano salvate anche per le campagne successive. Controlla comunque a ogni nuova inserzione: è un attimo, e ti evita una telefonata imbarazzante."
+      },
+      {
+        "type": "paragraph",
+        "content": "Se vuoi provarle (e non sarò io a dirti di non farlo), fallo su prodotti senza testo in vista o su immagini dove il marchio non è il protagonista. E guarda l'anteprima di ogni posizionamento, non solo quella del feed."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "content": "Perché un'immagine generata con l'IA si riconosce in mezzo secondo?"
+      },
+      {
+        "type": "paragraph",
+        "content": "L'etichetta storpiata è il caso più evidente, ma non è il punto principale. Il punto è che le immagini generate con l'IA si somigliano tutte."
+      },
+      {
+        "type": "paragraph",
+        "content": "Scorri il feed per cinque minuti e le noterai: la stessa luce calda e morbida, gli stessi colori saturi, la pelle troppo liscia, gli sfondi sfocati sempre allo stesso modo, quella patina \"da render\" che non trovi in nessuna foto vera. I modelli sono addestrati su materiale simile e tendono a produrre risultati simili: stessi font, stesse palette, stesse maschere."
+      },
+      {
+        "type": "paragraph",
+        "content": "Il risultato è che l'utente le riconosce prima ancora di leggere il testo. E le riconosce come pubblicità generica, quindi scrolla."
+      },
+      {
+        "type": "paragraph",
+        "content": "C'è poi un tema di fiducia. Se il tuo cliente vende un prodotto artigianale, un olio, un vino, un servizio fatto da persone vere, mostrare un mondo finto è un controsenso. Stai dicendo \"fidati di noi\" con un'immagine che, per definizione, non è mai esistita."
+      },
+      {
+        "type": "paragraph",
+        "content": "E sì, lo dico consapevole che molte copertine di questo blog sono generate con l'IA, compresa quella di questo articolo (lo trovi scritto nella pagina sull'[uso dell'intelligenza artificiale](/uso-intelligenza-artificiale/)). Una copertina di un articolo però non deve venderti niente. Un'inserzione sì."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "content": "Cosa conviene fare, allora?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Tornare al \"fai da te\". O meglio: tornare a girare e a fotografare davvero, e usare i programmi di montaggio per la post-produzione."
+      },
+      {
+        "type": "paragraph",
+        "content": "Fino a qualche anno fa poteva sembrare un consiglio da nostalgico. Oggi è il contrario: se tutti generano con l'IA, il contenuto girato dal vivo è quello che si distingue. E produrlo non è mai stato così facile."
+      },
+      {
+        "type": "paragraph",
+        "content": "Ecco un flusso di lavoro che funziona anche con poco budget:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Riprendi la scena vera. Il prodotto in mano, il laboratorio, il titolare che lavora, il cliente che lo usa. Va bene la fotocamera (la tua vecchia Canon nell'armadio, una Sony, una Nikon) e va bene anche lo smartphone. Conta che la scena sia autentica.",
+          "Cura due cose sole: luce e audio. Luce naturale da una finestra laterale e un microfono a clip da pochi euro fanno più differenza di qualsiasi filtro.",
+          "Monta con un programma vero. CapCut per partire in fretta e per i formati verticali, Final Cut Pro se lavori su Mac, DaVinci Resolve se vuoi un software professionale gratuito con una correzione colore di livello.",
+          "Il testo aggiungilo tu, in montaggio. Titoli, prezzo, logo e call to action li metti in post-produzione, con il font del brand. Così restano leggibili e identici in ogni formato.",
+          "Prepara i formati a mano. 9:16 per Reels e Storie, 4:5 o 1:1 per il feed. Caricali come asset separati invece di lasciare che sia Meta a ritagliare e ricostruire l'immagine."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": "L'IA, in questo flusso, può comunque darti una mano dove non tocca il brand: sottotitoli automatici, pulizia dell'audio, idee per il copy. È uno strumento in post-produzione, non l'autore della scena."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "content": "Quindi l'IA nelle Meta Ads va spenta del tutto?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Dipende."
+      },
+      {
+        "type": "paragraph",
+        "content": "Le ottimizzazioni che lavorano sulla distribuzione, sul formato o sulle varianti di testo possono avere senso, purché le controlli. Quelle che ridisegnano l'immagine o il video del prodotto, invece, le terrei spente ogni volta che c'è un marchio, un'etichetta o un volto da proteggere. Che, nelle campagne vere, è quasi sempre."
+      },
+      {
+        "type": "paragraph",
+        "content": "Le immagini generate dall'IA sono come i fiori di plastica: da lontano fanno la loro figura, non appassiscono mai e costano poco. Ma nessuno li regala alla persona che vuole conquistare. Se vuoi che il tuo brand venga scelto, mostragli qualcosa di vero: anche un po' storto, anche girato in un pomeriggio, ma con l'etichetta giusta."
+      }
+    ]
+  },
 ];
 
 export function getAllPosts(): Post[] {
