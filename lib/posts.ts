@@ -4467,6 +4467,7 @@ Redirect 301 /categoria/nome-slug-2 https://www.tuosito.it/categoria/nome-slug`
     "title": "Purchase doppio su Meta: quando WooCommerce conta ogni vendita due volte",
     "category": "meta-ads",
     "subcategory": "strategie-meta-ads",
+    "image": "/images/purchase-doppio-meta-featured.webp",
     "date": "2026-11-20",
     "excerpt": "Le tue campagne Meta vendono il doppio di quanto incassi? Non è un miracolo. È un evento contato due volte. Vediamo come scovarlo.",
     "content": "",
