@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
+import { useFormGuard } from './useFormGuard';
 
 interface QuickEmailFormProps {
   title?: string;
@@ -16,6 +17,7 @@ export default function QuickEmailForm({
   const [privacy, setPrivacy] = useState(false);
   const [loading, setLoading] = useState(false);
   const [status, setStatus] = useState<'idle' | 'ok' | 'error'>('idle');
+  const { honeypot, guard } = useFormGuard();
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -30,6 +32,7 @@ export default function QuickEmailForm({
           oggetto: 'Richiesta di contatto urgente',
           messaggio: `L'utente ${email} ha richiesto una consulenza urgente.`,
           recipientEmail,
+          ...guard(),
         }),
       });
       setStatus(res.ok ? 'ok' : 'error');
@@ -50,7 +53,8 @@ export default function QuickEmailForm({
             Ricevuto! Ti risponderò il prima possibile.
           </p>
         ) : (
-          <form onSubmit={handleSubmit} className="max-w-lg mx-auto">
+          <form onSubmit={handleSubmit} className="max-w-lg mx-auto relative">
+            {honeypot}
             <input
               type="email"
               value={email}

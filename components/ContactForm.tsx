@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
+import { useFormGuard } from './useFormGuard';
 
 interface ContactFormProps {
   title?: string;
@@ -16,6 +17,7 @@ export default function ContactForm({
 }: ContactFormProps) {
   const [loading, setLoading] = useState(false);
   const [status, setStatus] = useState<'idle' | 'ok' | 'error'>('idle');
+  const { honeypot, guard } = useFormGuard();
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -32,6 +34,7 @@ export default function ContactForm({
           oggetto: data.get('oggetto'),
           messaggio: data.get('messaggio'),
           recipientEmail,
+          ...guard(),
         }),
       });
 
@@ -63,7 +66,8 @@ export default function ContactForm({
       <h2 className="text-3xl font-bold mb-2 text-center">{title}</h2>
       {subtitle && <p className="text-gray-600 text-center mb-8">{subtitle}</p>}
 
-      <form onSubmit={handleSubmit} className="space-y-6">
+      <form onSubmit={handleSubmit} className="space-y-6 relative">
+        {honeypot}
         <div>
           <label htmlFor="nome" className="block text-gray-700 font-semibold mb-2">
             Il tuo nome

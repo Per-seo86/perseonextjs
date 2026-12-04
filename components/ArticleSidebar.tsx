@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { useState } from 'react';
 import { categoryMeta, Post } from '@/lib/posts';
+import { useFormGuard } from './useFormGuard';
 
 interface ArticleSidebarProps {
   recentPosts: Post[];
@@ -13,6 +14,7 @@ export default function ArticleSidebar({ recentPosts, currentCategory }: Article
   const [formData, setFormData] = useState({ nome: '', email: '', oggetto: '', messaggio: '' });
   const [loading, setLoading] = useState(false);
   const [status, setStatus] = useState<'idle' | 'ok' | 'error'>('idle');
+  const { honeypot, guard } = useFormGuard();
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -21,7 +23,7 @@ export default function ArticleSidebar({ recentPosts, currentCategory }: Article
       const res = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ ...formData, recipientEmail: 'info@perseo.biz' }),
+        body: JSON.stringify({ ...formData, recipientEmail: 'info@perseo.biz', ...guard() }),
       });
       setStatus(res.ok ? 'ok' : 'error');
     } catch {
@@ -92,7 +94,8 @@ export default function ArticleSidebar({ recentPosts, currentCategory }: Article
               Messaggio inviato! Ti risponderò presto.
             </p>
           ) : (
-          <form onSubmit={handleSubmit} className="space-y-3">
+          <form onSubmit={handleSubmit} className="space-y-3 relative">
+            {honeypot}
             <div>
               <label className="block text-sm text-gray-600 mb-1">Il tuo nome</label>
               <input
