@@ -5310,6 +5310,306 @@ Redirect 301 /categoria/nome-slug-2 https://www.tuosito.it/categoria/nome-slug`
       }
     ]
   },
+  {
+    "slug": "google-shopping-sospeso-italia",
+    "title": "Google Shopping sospeso in Italia: perché è successo e cosa fare adesso",
+    "category": "google-ads",
+    "date": "2026-12-16",
+    "excerpt": "I tuoi annunci con foto e prezzo sono spariti da Google proprio sotto Natale? Non è un problema del tuo account. È una decisione di Google. Vediamo perché e come limitare i danni.",
+    "content": "",
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Il 16 dicembre, a nove giorni da Natale, Google ha spento gli annunci Shopping in Italia. Quelli con la foto del prodotto, il prezzo e il nome del negozio che compaiono in cima ai risultati quando cerchi \"friggitrice ad aria\" o \"scarpe da trail uomo\"."
+      },
+      {
+        "type": "paragraph",
+        "content": "Se gestisci un e-commerce, probabilmente te ne sei accorto dalla spesa: le campagne Shopping verso l'Italia si sono fermate quasi di colpo. E la prima reazione è controllare se hai sbagliato qualcosa nel feed, se il Merchant Center è sospeso, se è scaduta la carta."
+      },
+      {
+        "type": "paragraph",
+        "content": "No. Il tuo account non c'entra. È una decisione di Google, presa per ragioni legali, e vale per tutti."
+      },
+      {
+        "type": "paragraph",
+        "content": "In questo articolo ti spiego cosa è successo esattamente, perché Google lo ha fatto, cosa succede alle tue Performance Max e alle campagne sulla Rete di ricerca, e soprattutto cosa puoi fare per non buttare via le ultime settimane dell'anno."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "content": "Cosa è successo esattamente?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Google ha pubblicato un avviso nel Centro assistenza di Google Ads e lo ha mandato via email agli inserzionisti. In buona sostanza dice questo: in risposta a una richiesta di ingiunzione provvisoria sugli annunci Shopping, entro la mattina del 16 dicembre 2026 rimuove temporaneamente dall'Italia tre tipi di annunci."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Annunci Shopping dei commercianti: quelli che crei tu con una campagna Shopping o una Performance Max collegata al feed.",
+          "Annunci Shopping dei CSS: quelli pubblicati tramite i servizi di shopping comparativo (in Italia per comparire nello Shopping devi passare da un CSS, anche se spesso è quello di Google e nemmeno lo sai).",
+          "Annunci di inventario locale: quelli che mostrano un prodotto disponibile nel negozio fisico vicino a chi cerca."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": "Le superfici coinvolte sono tre: la Ricerca Google, Google Immagini e Google Lens. E il blocco riguarda chi cerca dall'Italia, non dove ha sede il negozio. Se sei un e-commerce calabrese che vende anche in Germania, i tuoi annunci Shopping in Germania continuano a girare. Se sei un negozio tedesco che vende in Italia, in Italia non li vedi più."
+      },
+      {
+        "type": "paragraph",
+        "content": "Secondo Google non cambia niente per:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "le schede gratuite dei prodotti nella Ricerca (le cosiddette free listings);",
+          "gli annunci Shopping rivolti a tutti gli altri paesi, europei e non;",
+          "gli annunci testuali sulla Rete di ricerca, YouTube e Display."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": "Quanto dura? Google parla di rimozione \"temporanea\" ma non ha dato una data di fine. L'unica indicazione è che a gennaio 2027 arriverà una nuova esperienza Shopping per tutto lo Spazio economico europeo, Italia compresa. Su quando torneranno gli annunci in Italia, invece, silenzio."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "content": "Perché Google ha spento lo Shopping in Italia?"
+      },
+      {
+        "type": "paragraph",
+        "content": "La risposta ufficiale sta tutta in una frase: \"in risposta a una richiesta di ingiunzione provvisoria\". Un'ingiunzione provvisoria (o provvedimento cautelare) è una misura che un giudice può prendere in via urgente, prima della sentenza, per evitare che un danno continui mentre la causa va avanti."
+      },
+      {
+        "type": "paragraph",
+        "content": "Google non ha detto chi ha presentato la richiesta, a quale tribunale, né se un giudice abbia già deciso qualcosa. Quindi tutto quello che leggi in giro sul \"chi\" è un'ipotesi. Te lo dico subito, così sai quanto pesare il resto di questa sezione."
+      },
+      {
+        "type": "paragraph",
+        "content": "Quello che si può fare è mettere in fila il contesto, che è pubblico e va avanti da quindici anni."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "content": "La vecchia storia dell'autopreferenza"
+      },
+      {
+        "type": "paragraph",
+        "content": "Nel 2017 la Commissione europea ha multato Google per 2,42 miliardi di euro. L'accusa: favorire il proprio servizio di confronto prezzi (Google Shopping) nei risultati di ricerca, a scapito dei comparatori concorrenti. In gergo si chiama autopreferenza: sei l'arbitro della partita e intanto giochi in una delle due squadre. A settembre 2024 la Corte di giustizia dell'Unione europea ha confermato la multa in via definitiva."
+      },
+      {
+        "type": "paragraph",
+        "content": "Da quella decisione nascono due conseguenze che ci riguardano."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Il sistema dei CSS: per rispondere all'Antitrust, Google ha aperto lo spazio Shopping ai comparatori di terze parti. È il motivo per cui in Europa i tuoi annunci passano da un CSS.",
+          "Le cause per i danni: con la multa confermata, i comparatori che si sentono danneggiati possono chiedere un risarcimento davanti ai tribunali nazionali. E lo stanno facendo. In Svezia, a luglio 2026, un tribunale ha dato ragione a PriceRunner. In Italia, dal maggio 2025, c'è la causa da 2,97 miliardi di euro di 7Pixel (Trovaprezzi.it) davanti al Tribunale di Milano, per il periodo 2010-2017."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": "Attenzione: molti articoli collegano la sospensione a quest'ultima causa, ma al momento non ci sono elementi ufficiali per farlo. È un'ipotesi plausibile, niente di più."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "content": "Il Digital Markets Act"
+      },
+      {
+        "type": "paragraph",
+        "content": "C'è poi un secondo fronte, più recente. Il Digital Markets Act (DMA) è il regolamento europeo che impone alle grandi piattaforme di non favorire i propri servizi. Nel 2026 la Commissione ha contestato di nuovo a Google l'autopreferenza nella Ricerca, e un gruppo di comparatori ha protestato contro un nuovo box Shopping che Google stava preparando."
+      },
+      {
+        "type": "paragraph",
+        "content": "La \"nuova esperienza Shopping per lo SEE\" annunciata per gennaio 2027 sembra la risposta a questo fronte. Ma Google non ha chiarito se e quanto sia collegata alla vicenda italiana."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "content": "Perché spegnere tutto invece di aspettare?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Qui entro nel campo delle ipotesi, e te lo segnalo. Se un giudice può ordinare di fermare gli annunci Shopping, per Google è più prudente toglierli prima, in modo controllato, che rischiare penali o un ordine eseguito da un giorno all'altro. Farlo a dicembre fa male a tutti, ma soprattutto agli inserzionisti. Google lo sa: nell'email scrive che la decisione \"non è stata presa alla leggera\". Magra consolazione, lo so."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "content": "Ma la Performance Max resta attiva?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Sì, ma non come prima. Ed è qui che molti si stanno facendo un'idea sbagliata."
+      },
+      {
+        "type": "paragraph",
+        "content": "La Performance Max (PMax) non viene spenta: la campagna resta attiva e può continuare a spendere. Però perde proprio i posizionamenti Shopping su Ricerca, Immagini e Lens in Italia, che per un e-commerce sono quasi sempre la fetta più grossa. Quanto resta dipende da come l'hai costruita."
+      },
+      {
+        "type": "list",
+        "items": [
+          "PMax con il solo feed: se la tua PMax ha i prodotti ma nessun asset (niente titoli, descrizioni, immagini o video), secondo Google non può comparire negli annunci testuali di Ricerca, su YouTube o su Discover. In pratica in Italia resta con pochissimo spazio. Di fatto è quasi ferma.",
+          "PMax con tutti gli asset: se hai caricato titoli, descrizioni, immagini e video, Google sposta in automatico la spesa su annunci testuali di Ricerca, YouTube, Discover, Gmail e Display. Google stesso avverte che nel breve periodo CPC e ROAS dovranno \"ricalibrarsi\", cioè per qualche settimana i numeri balleranno."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": "Le campagne sulla Rete di ricerca non sono toccate: gli annunci testuali continuano a girare come prima. Anzi, con lo Shopping fuori dai piedi, è probabile che ricevano più impressioni e più concorrenza nelle prime posizioni."
+      },
+      {
+        "type": "paragraph",
+        "content": "Le campagne Shopping standard verso l'Italia, invece, perdono quasi tutto lo spazio. Se puntano anche ad altri paesi, lì continuano."
+      },
+      {
+        "type": "paragraph",
+        "content": "Immagina il mercatino di Natale in piazza: da un giorno all'altro un'ordinanza fa togliere tutte le bancarelle. I negozi sul corso restano aperti, la merce è la stessa, i clienti pure. Ma chi passa non vede più i prodotti esposti in bella vista con il cartellino del prezzo. Per farli entrare servono insegne, vetrine, qualcuno sulla porta. Ecco, la Search, gli asset della PMax e i canali fuori da Google sono le tue insegne."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "content": "Come rimediare alla chiusura di Google Shopping?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Non puoi riaccendere lo Shopping in Italia. Puoi però spostare la domanda su canali che funzionano ancora. Ti propongo un ordine di lavoro, dal più urgente al meno urgente."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "content": "1. Guarda dove stavi spendendo"
+      },
+      {
+        "type": "paragraph",
+        "content": "Prima di toccare qualsiasi cosa, capisci quanto pesava lo Shopping. In Google Ads apri la campagna → \"Approfondimenti e report\" → il report delle località, e guarda la riga dell'Italia. Per le PMax usa il report \"Canali\", che mostra la spesa per Ricerca, Shopping, YouTube, Display e così via."
+      },
+      {
+        "type": "paragraph",
+        "content": "Se lo Shopping valeva il 10% del fatturato da Google, hai un problema gestibile. Se valeva il 60%, devi muoverti oggi."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "content": "2. Completa gli asset della Performance Max"
+      },
+      {
+        "type": "paragraph",
+        "content": "È la cosa più veloce che puoi fare e quella con l'effetto più immediato. Se hai PMax con il solo feed, aggiungi gli asset: fino a 15 titoli brevi (30 caratteri), fino a 5 titoli lunghi e 5 descrizioni (90 caratteri), immagini in tutti i formati e almeno un video. Senza video Google ne genera uno in automatico, e di solito si vede."
+      },
+      {
+        "type": "paragraph",
+        "content": "Scrivi testi che dicano da soli cosa vendi, perché possono comparire accanto a un video su YouTube o in Gmail, senza la foto del prodotto a fare il lavoro. \"Spedizione gratuita\" da solo non dice niente. \"Olio extravergine calabrese, spedito in 48 ore\" sì."
+      },
+      {
+        "type": "paragraph",
+        "content": "Poi, come suggerisce Google stesso, allenta per qualche settimana il ROAS target. Se lo lasci com'è su una campagna che ha appena perso il suo canale migliore, rischi che smetta di spendere del tutto."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "content": "3. Rafforza le campagne sulla Rete di ricerca"
+      },
+      {
+        "type": "paragraph",
+        "content": "Lo spazio lasciato libero dallo Shopping va a finire, in buona parte, sugli annunci testuali. Se non ci sei, ci saranno i tuoi concorrenti."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Usa i termini di ricerca dello Shopping: nel report dei termini di ricerca delle tue campagne Shopping e PMax trovi le query che portavano vendite. Sono le tue keyword di partenza, già testate.",
+          "Crea campagne per categoria o prodotto di punta: non serve rifare tutto il catalogo. Parti dalle linee che rendevano di più su Shopping.",
+          "Corrispondenza a frase ed esatta: se l'account è piccolo, evita la generica. Ti serve controllo, non esplorazione.",
+          "Recupera un po' di \"vetrina\": aggiungi gli asset immagine (le immagini negli annunci di ricerca), gli asset prezzo e gli asset promozione. Non è lo Shopping, ma è il modo più vicino per mostrare foto e prezzo in un annuncio testuale."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": "Se devi creare le campagne da zero, ho spiegato come strutturarle oggi nell'articolo su [SKAG e STAG nelle campagne Google Ads](/google-ads/skag-vs-stag-levoluzione-della-struttura-delle-campagne-google-ads-e-perche-non-puoi-piu-ignorarla/)."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "content": "4. Sposta il feed su YouTube e Demand Gen"
+      },
+      {
+        "type": "paragraph",
+        "content": "Le campagne basate sul feed continuano a funzionare su YouTube e Display. Una campagna Demand Gen collegata al Merchant Center mostra i tuoi prodotti su YouTube, Discover e Gmail. Non intercetta chi sta cercando quel prodotto adesso, ma raggiunge chi ha visitato il sito o chi somiglia ai tuoi clienti. Per il remarketing di fine anno è un'ottima alternativa."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "content": "5. Non cancellare le campagne Shopping"
+      },
+      {
+        "type": "paragraph",
+        "content": "Lasciale come sono. Non spendono in Italia, quindi non ti costano niente, e quando Google riattiverà gli annunci ripartiranno con lo storico e le impostazioni che conosci. Se le cancelli, ricominci da zero proprio quando tutti gli altri ripartono avvantaggiati."
+      },
+      {
+        "type": "paragraph",
+        "content": "Allo stesso modo, tieni il feed del Merchant Center aggiornato: prezzi, disponibilità, promozioni. Le schede gratuite, secondo Google, restano attive, e il feed serve comunque a PMax, Demand Gen e al ritorno dello Shopping."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "content": "6. Guarda fuori da Google"
+      },
+      {
+        "type": "paragraph",
+        "content": "Non mettere tutte le uova nello stesso paniere è un consiglio banale finché il paniere non cade. Ora è caduto."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Microsoft Advertising: le campagne Shopping su Bing in Italia non sono toccate. Il volume è molto più basso di Google, ma puoi importare le campagne da Google Ads in pochi minuti.",
+          "Meta Ads con il catalogo: le inserzioni con catalogo (Advantage+ catalogo) mostrano i tuoi prodotti a chi ha visitato il sito o a pubblici nuovi. Se hai già il catalogo collegato, alza il budget di quelle campagne. Se non sai da dove partire, qui trovi come funzionano le [DPA per le Meta Ads](/meta-ads/dpa-per-le-meta-ads/).",
+          "Email e SMS: la tua lista clienti non dipende da nessun tribunale. Per le ultime spedizioni utili prima di Natale e per i saldi di gennaio, è il canale più economico che hai."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "content": "7. Segnati la data, per non impazzire coi numeri"
+      },
+      {
+        "type": "paragraph",
+        "content": "Metti una nota in Google Ads e in GA4 con la data del 16 dicembre 2026. Fra un anno, quando confronterai dicembre 2027 con dicembre 2026, ti servirà ricordare perché c'è quel buco."
+      },
+      {
+        "type": "paragraph",
+        "content": "E nelle prossime settimane non guardare solo il ROAS dentro Google Ads: guarda il fatturato totale del sito diviso per la spesa pubblicitaria totale (il MER). Una parte delle vendite che prima passavano dallo Shopping arriverà comunque, dalla Search, dall'organico o dal diretto. Se guardi una campagna alla volta, rischi di spegnere la cosa sbagliata."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "content": "Quanto durerà la sospensione?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Dipende. E non lo dico per non sbilanciarmi: oggi nessuno lo sa, nemmeno chi scrive che \"tornerà a gennaio\"."
+      },
+      {
+        "type": "paragraph",
+        "content": "Gli scenari realistici sono tre:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Ritorno con la nuova esperienza SEE di gennaio 2027: è quello che Google lascia intendere, ma senza promesse. Se gli annunci tornano in una forma nuova, potrebbero cambiare anche le regole per i CSS e per le PMax.",
+          "Sospensione più lunga: se il giudice decide di mantenere il blocco fino al termine della causa, o se la nuova esperienza tarda. In quel caso le misure di questo articolo diventano la tua strategia, non un tampone.",
+          "Ritorno rapido: se la richiesta di ingiunzione viene respinta. Possibile, ma non ci farei affidamento per pianificare gennaio."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": "Il mio consiglio è di comportarti come se lo Shopping non tornasse prima di febbraio. Se torna prima, meglio: avrai una Search più solida e PMax più complete di prima."
+      },
+      {
+        "type": "paragraph",
+        "content": "Torna in mente il mercatino in piazza: le bancarelle prima o poi rientreranno. Ma i negozi che nel frattempo hanno sistemato l'insegna, quando la piazza si riempirà di nuovo, si troveranno con un cliente in più."
+      }
+    ]
+  },
 ];
 
 export function getAllPosts(): Post[] {
