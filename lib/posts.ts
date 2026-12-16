@@ -5314,6 +5314,7 @@ Redirect 301 /categoria/nome-slug-2 https://www.tuosito.it/categoria/nome-slug`
     "slug": "google-shopping-sospeso-italia",
     "title": "Google Shopping sospeso in Italia: perché è successo e cosa fare adesso",
     "category": "google-ads",
+    "image": "/images/google-shopping-sospeso-italia-featured.webp",
     "date": "2026-12-16",
     "excerpt": "I tuoi annunci con foto e prezzo sono spariti da Google proprio sotto Natale? Non è un problema del tuo account. È una decisione di Google. Vediamo perché e come limitare i danni.",
     "content": "",
