@@ -45,6 +45,7 @@ export function SiteJsonLd() {
               addressCountry: 'IT',
             },
             founder: { '@id': PERSON_ID },
+            sameAs: ['https://www.linkedin.com/company/perseoalsud/'],
             knowsAbout: ['SEO', 'Google Ads', 'Meta Ads', 'Digital Marketing'],
           },
           {
