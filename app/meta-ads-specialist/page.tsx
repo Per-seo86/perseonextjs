@@ -3,6 +3,7 @@ import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import QuickEmailForm from '@/components/QuickEmailForm';
 import ContactForm from '@/components/ContactForm';
+import { WebPageJsonLd } from '@/components/StructuredData';
 
 export const metadata: Metadata = {
   title: 'Perché e come scegliere un Meta Ads Specialist | Perseo',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
 export default function MetaAdsSpecialist() {
   return (
     <div>
+      <WebPageJsonLd path="/meta-ads-specialist/" metadata={metadata} />
 
       {/* ── HERO ── */}
       <section

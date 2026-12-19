@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import { WebPageJsonLd } from '@/components/StructuredData';
 
 interface ShowcaseItem {
   slug: string;
@@ -101,6 +102,11 @@ export default async function ShowcasePage({ params }: PageProps) {
 
   return (
     <div>
+      <WebPageJsonLd
+        path={`/showcase/${item.slug}/`}
+        name={`${item.title} | Showcase - Perseo`}
+        description={item.description}
+      />
       <section className="bg-gradient-to-br from-purple-600 via-purple-500 to-pink-500 text-white py-16">
         <div className="container mx-auto px-4 max-w-4xl">
           <div className="text-sm mb-4">

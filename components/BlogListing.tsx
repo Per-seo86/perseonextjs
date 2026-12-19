@@ -2,6 +2,7 @@ import Breadcrumb from '@/components/Breadcrumb';
 import Link from 'next/link';
 import Image from 'next/image';
 import { getAllPosts, categoryMeta } from '@/lib/posts';
+import { WebPageJsonLd } from '@/components/StructuredData';
 
 // Articoli per pagina nell'archivio /blog/ (le pagine successive sono /blog/page/N/, come in WordPress)
 export const POSTS_PER_PAGE = 9;
@@ -51,6 +52,12 @@ export default function BlogListing({ page }: { page: number }) {
   return (
     <div>
       {/* Hero Section */}
+      <WebPageJsonLd
+        path={page > 1 ? `/blog/page/${page}/` : '/blog/'}
+        type="CollectionPage"
+        name={page > 1 ? `Blog - Pagina ${page} | Novità dal mondo Digital - Perseo` : 'Blog | Novità dal mondo Digital - Perseo'}
+        description="Guide, consigli e strategie su SEO, Google Ads, Meta Ads e Digital Marketing."
+      />
       <section className="bg-gradient-to-br from-purple-600 via-purple-500 to-pink-500 text-white py-16">
         <div className="container mx-auto px-4">
           <Breadcrumb items={page > 1 ? [{ label: 'Blog', href: '/blog/' }, { label: `Pagina ${page}` }] : [{ label: 'Blog' }]} light />

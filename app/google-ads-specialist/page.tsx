@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import QuickEmailForm from '@/components/QuickEmailForm';
 import ContactForm from '@/components/ContactForm';
+import { WebPageJsonLd } from '@/components/StructuredData';
 
 export const metadata: Metadata = {
   title: 'Google Ads Specialist | Perseo',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
 export default function GoogleAdsSpecialist() {
   return (
     <div>
+      <WebPageJsonLd path="/google-ads-specialist/" metadata={metadata} />
 
       {/* ── HERO ── */}
       <section

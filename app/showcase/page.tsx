@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Breadcrumb from '@/components/Breadcrumb';
 import Link from 'next/link';
+import { WebPageJsonLd } from '@/components/StructuredData';
 
 export const metadata: Metadata = {
   title: 'Showcase - Strumenti e Tool per il Digital Marketing | Perseo',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
 export default function Showcase() {
   return (
     <div>
+      <WebPageJsonLd path="/showcase/" metadata={metadata} type="CollectionPage" />
       <section className="bg-gradient-to-br from-purple-600 via-purple-500 to-pink-500 text-white py-16">
         <div className="container mx-auto px-4">
           <Breadcrumb items={[{ label: 'Showcase' }]} light />

@@ -7,6 +7,7 @@ import { generateId } from '@/lib/utils';
 import ArticleSidebar from '@/components/ArticleSidebar';
 import QuickEmailForm from '@/components/QuickEmailForm';
 import Breadcrumb from '@/components/Breadcrumb';
+import { WebPageJsonLd, SITE_URL, ORG_ID, PERSON_ID, WEBSITE_ID } from '@/components/StructuredData';
 
 function AiImageLabel() {
   return (
@@ -108,8 +109,36 @@ export default async function PostPage({ params }: PageProps) {
 
   const faqSchema = post.sections ? buildFaqSchema(post.sections) : null;
 
+  const postPath = `/${category}/${slug}/`;
+  const articleSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    '@id': `${SITE_URL}${postPath}#article`,
+    headline: post.title,
+    description: post.excerpt,
+    datePublished: post.date,
+    inLanguage: 'it-IT',
+    articleSection: categoryMeta[category]?.name || category,
+    ...(post.image && { image: `${SITE_URL}${post.image}` }),
+    author: { '@id': PERSON_ID },
+    publisher: { '@id': ORG_ID },
+    mainEntityOfPage: { '@id': `${SITE_URL}${postPath}#webpage` },
+    isPartOf: { '@id': WEBSITE_ID },
+  };
+
   return (
     <div>
+      <WebPageJsonLd
+        path={postPath}
+        name={`${post.title} | Perseo`}
+        description={post.excerpt}
+        image={post.image}
+        datePublished={post.date}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema).replace(/</g, '\\u003c') }}
+      />
       {faqSchema && (
         <script
           type="application/ld+json"

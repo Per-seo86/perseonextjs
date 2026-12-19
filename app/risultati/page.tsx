@@ -3,6 +3,7 @@ import Breadcrumb from '@/components/Breadcrumb';
 import Link from 'next/link';
 import Image from 'next/image';
 import ContactForm from '@/components/ContactForm';
+import { WebPageJsonLd } from '@/components/StructuredData';
 
 export const metadata: Metadata = {
   title: 'I miei risultati | Perseo - Case Study SEO, Google Ads e Meta Ads',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
 export default function Risultati() {
   return (
     <div>
+      <WebPageJsonLd path="/risultati/" metadata={metadata} />
       <section className="bg-gradient-to-br from-purple-600 via-purple-500 to-pink-500 text-white py-16">
         <div className="container mx-auto px-4">
           <Breadcrumb items={[{ label: 'Risultati' }]} light />

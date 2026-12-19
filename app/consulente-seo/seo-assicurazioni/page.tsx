@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Breadcrumb from '@/components/Breadcrumb';
 import Link from 'next/link';
 import ContactForm from '@/components/ContactForm';
+import { WebPageJsonLd } from '@/components/StructuredData';
 
 export const metadata: Metadata = {
   title: 'SEO per assicurazioni: agenzie e broker | Perseo',
@@ -13,6 +14,7 @@ const ext = 'text-purple-600 hover:underline';
 export default function SEOAssicurazioni() {
   return (
     <div>
+      <WebPageJsonLd path="/consulente-seo/seo-assicurazioni/" metadata={metadata} />
       {/* Hero */}
       <section className="relative bg-gradient-to-br from-blue-600 via-blue-400 to-cyan-400 text-white pt-20 pb-32 overflow-hidden">
         <div className="container mx-auto px-4 text-center relative z-10">

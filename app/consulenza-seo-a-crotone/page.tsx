@@ -3,6 +3,7 @@ import Breadcrumb from '@/components/Breadcrumb';
 import Link from 'next/link';
 import ContactForm from '@/components/ContactForm';
 import QuickEmailForm from '@/components/QuickEmailForm';
+import { WebPageJsonLd } from '@/components/StructuredData';
 
 export const metadata: Metadata = {
   title: 'SEO a Crotone: consulenza per il posizionamento su Google | Perseo',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
 export default function ConsulenzaSEOCrotone() {
   return (
     <div>
+      <WebPageJsonLd path="/consulenza-seo-a-crotone/" metadata={metadata} />
       {/* Hero */}
       <section className="relative bg-gradient-to-br from-blue-600 via-blue-400 to-cyan-400 text-white pt-20 pb-32 overflow-hidden">
         <div className="container mx-auto px-4 text-center relative z-10">

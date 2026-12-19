@@ -10,6 +10,7 @@ import {
   categoryMeta,
 } from '@/lib/posts';
 import { categoryDescriptions } from '@/lib/categoryDescriptions';
+import { WebPageJsonLd } from '@/components/StructuredData';
 
 interface PageProps {
   params: Promise<{
@@ -118,6 +119,12 @@ export default async function CategoryPage({ params }: PageProps) {
 
     return (
       <div>
+        <WebPageJsonLd
+          path={`/category/${categorySlug}/${subcategorySlug}/`}
+          type="CollectionPage"
+          name={`${subMeta.name} | Blog Perseo`}
+          description={`Articoli su ${subMeta.name}`}
+        />
         <section className="bg-gradient-to-br from-purple-600 via-purple-500 to-pink-500 text-white py-16">
           <div className="container mx-auto px-4">
             <Breadcrumb
@@ -179,6 +186,12 @@ export default async function CategoryPage({ params }: PageProps) {
 
   return (
     <div>
+      <WebPageJsonLd
+        path={`/category/${categorySlug}/`}
+        type="CollectionPage"
+        name={`${parentMeta.name} | Blog Perseo`}
+        description={`Tutti gli articoli sulla categoria ${parentMeta.name}`}
+      />
       <section className="bg-gradient-to-br from-purple-600 via-purple-500 to-pink-500 text-white py-16">
         <div className="container mx-auto px-4">
           <Breadcrumb

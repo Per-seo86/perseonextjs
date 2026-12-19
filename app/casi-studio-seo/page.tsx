@@ -5,6 +5,7 @@ import Link from 'next/link';
 import ContactForm from '@/components/ContactForm';
 import TableOfContents from '@/components/TableOfContents';
 import { generateId } from '@/lib/utils';
+import { WebPageJsonLd } from '@/components/StructuredData';
 
 export const metadata: Metadata = {
   title: 'Casi studio SEO: i più problematici e come li ho risolti | Perseo',
@@ -21,6 +22,7 @@ const CASI = [
 export default function CasiSEO() {
   return (
     <div>
+      <WebPageJsonLd path="/casi-studio-seo/" metadata={metadata} />
       {/* Hero */}
       <section className="relative bg-gradient-to-br from-blue-600 via-blue-400 to-cyan-400 text-white pt-20 pb-32 overflow-hidden">
         <div className="container mx-auto px-4 text-center relative z-10">

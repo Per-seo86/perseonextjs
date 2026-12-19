@@ -4,6 +4,7 @@ import Script from "next/script";
 import "./globals.css";
 import Layout from "@/components/Layout";
 import CookieBanner from "@/components/CookieBanner";
+import { SiteJsonLd } from "@/components/StructuredData";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -72,6 +73,7 @@ export default function RootLayout({
             })(window,document,'script','dataLayer','GTM-5ZFQDPMR');
           `}
         </Script>
+        <SiteJsonLd />
       </head>
       <body className={`${inter.variable} font-sans antialiased`}>
         {/* GTM noscript fallback */}

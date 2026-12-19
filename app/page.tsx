@@ -3,6 +3,7 @@ import Image from 'next/image';
 import { getAllPosts } from '@/lib/posts';
 import ContactForm from '@/components/ContactForm';
 import TestimonialSlider from '@/components/TestimonialSlider';
+import { WebPageJsonLd } from '@/components/StructuredData';
 
 export default function Home() {
   const allPosts = getAllPosts();
@@ -10,6 +11,11 @@ export default function Home() {
 
   return (
     <div>
+      <WebPageJsonLd
+        path="/"
+        name="Perseo - Digital Marketing Specialist | SEO, Google Ads, Meta Ads"
+        description="Digital Strategist da più di 10 anni specializzato in SEO, Google Ads e Meta Ads. Consulenze e strategie su misura per far crescere la tua azienda online."
+      />
 
       {/* ── HERO ── */}
       <section

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
+import { WebPageJsonLd } from '@/components/StructuredData';
 
 export const metadata: Metadata = {
   title: "Uso dell'intelligenza artificiale | Perseo",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
 export default function UsoIntelligenzaArtificiale() {
   return (
     <div>
+      <WebPageJsonLd path="/uso-intelligenza-artificiale/" metadata={metadata} />
       {/* Hero */}
       <section className="bg-gradient-to-br from-purple-600 via-purple-500 to-pink-500 text-white py-16">
         <div className="container mx-auto px-4 max-w-4xl">
