@@ -120,8 +120,14 @@ export default async function PostPage({ params }: PageProps) {
     inLanguage: 'it-IT',
     articleSection: categoryMeta[category]?.name || category,
     ...(post.image && { image: `${SITE_URL}${post.image}` }),
-    author: { '@id': PERSON_ID },
-    publisher: { '@id': ORG_ID },
+    // name/url espliciti: Google non sempre risolve gli @id tra blocchi JSON-LD diversi
+    author: { '@type': 'Person', '@id': PERSON_ID, name: 'Lorenzo Curia', url: `${SITE_URL}/chi-sono/` },
+    publisher: {
+      '@type': 'Organization',
+      '@id': ORG_ID,
+      name: 'Perseo',
+      logo: { '@type': 'ImageObject', url: `${SITE_URL}/logo-perseo-orizzontale.png` },
+    },
     mainEntityOfPage: { '@id': `${SITE_URL}${postPath}#webpage` },
     isPartOf: { '@id': WEBSITE_ID },
   };
